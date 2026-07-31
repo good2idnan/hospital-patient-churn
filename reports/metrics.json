@@ -1,0 +1,184 @@
+{
+  "project": "Hospital Patient Churn Prediction",
+  "task": "Binary classification \u2014 unplanned readmission within 30 days",
+  "dataset": {
+    "source": "UCI ML Repository id 296 (Diabetes 130-US Hospitals, 1999-2008)",
+    "raw_rows": 101766,
+    "cohort_rows": 99340,
+    "features": 35,
+    "positive_rate": 0.11389,
+    "unique_patients": 69987,
+    "cohort_rules": [
+      "Removed discharge dispositions 11/13/14/19/20/21 (expired or hospice) \u2014 these patients cannot be readmitted, so the label is undefined",
+      "Split on patient_nbr with GroupShuffleSplit so no patient appears in two splits; asserted zero overlap at train time"
+    ]
+  },
+  "split": {
+    "train": 69613,
+    "validation": 14868,
+    "test": 14859,
+    "strategy": "GroupShuffleSplit on patient_nbr (70/15/15)",
+    "patients": {
+      "train": 48990,
+      "validation": 10498,
+      "test": 10499
+    }
+  },
+  "best_model": "XGBoost",
+  "validation": {
+    "Logistic Regression": {
+      "pr_auc": 0.20811236603520133,
+      "roc_auc": 0.6600690076444005,
+      "f1": 0.27118147170917617,
+      "precision": 0.18123040752351097,
+      "recall": 0.5384167636786962,
+      "brier": 0.22786377980729144,
+      "threshold": 0.505722870601029
+    },
+    "Random Forest": {
+      "pr_auc": 0.21248841800598034,
+      "roc_auc": 0.6665752023973406,
+      "f1": 0.2848387567488691,
+      "precision": 0.19006815968841284,
+      "recall": 0.5681024447031432,
+      "brier": 0.20939576444329921,
+      "threshold": 0.49142499175792004
+    },
+    "XGBoost": {
+      "pr_auc": 0.21716122719978936,
+      "roc_auc": 0.662871430658162,
+      "f1": 0.28067856356025556,
+      "precision": 0.22580645161290322,
+      "recall": 0.37077997671711294,
+      "brier": 0.20718160271644592,
+      "threshold": 0.5775346755981445
+    },
+    "LightGBM": {
+      "pr_auc": 0.2157363718820976,
+      "roc_auc": 0.6601691771756886,
+      "f1": 0.2750407830342578,
+      "precision": 0.19106980961015413,
+      "recall": 0.49068684516880096,
+      "brier": 0.1946577435443733,
+      "threshold": 0.4987365615530578
+    },
+    "XGBoost + SMOTE": {
+      "pr_auc": 0.21497220119570815,
+      "roc_auc": 0.6640707649269423,
+      "f1": 0.28101071975497705,
+      "precision": 0.20935539075869938,
+      "recall": 0.42724097788125726,
+      "brier": 0.09803815931081772,
+      "threshold": 0.1531347632408142
+    }
+  },
+  "test": {
+    "pr_auc": 0.23208554052206531,
+    "roc_auc": 0.6770095888366573,
+    "f1": 0.26648122392211404,
+    "precision": 0.2502612330198537,
+    "recall": 0.28494943486020224,
+    "brier": 0.20902788639068604,
+    "threshold": 0.6206605434417725
+  },
+  "test_no_skill_pr_auc": 0.11313,
+  "recall_operating_point": {
+    "target_recall": 0.6,
+    "threshold": 0.5406982898712158,
+    "precision": 0.25924063364344985,
+    "recall": 0.60011641443539
+  },
+  "confusion_matrix": [
+    [
+      11743,
+      1435
+    ],
+    [
+      1202,
+      479
+    ]
+  ],
+  "top_features": [
+    {
+      "feature": "number_inpatient",
+      "mean_abs_shap": 0.24031835794448853
+    },
+    {
+      "feature": "discharge_group_Transferred",
+      "mean_abs_shap": 0.15273511409759521
+    },
+    {
+      "feature": "discharge_group_Home",
+      "mean_abs_shap": 0.10455494374036789
+    },
+    {
+      "feature": "total_prior_visits",
+      "mean_abs_shap": 0.06932904571294785
+    },
+    {
+      "feature": "number_diagnoses",
+      "mean_abs_shap": 0.0679483413696289
+    },
+    {
+      "feature": "num_medications",
+      "mean_abs_shap": 0.06314507126808167
+    },
+    {
+      "feature": "payer_group_Unknown",
+      "mean_abs_shap": 0.061165742576122284
+    },
+    {
+      "feature": "age_ordinal",
+      "mean_abs_shap": 0.060674816370010376
+    },
+    {
+      "feature": "n_meds_active",
+      "mean_abs_shap": 0.05760767310857773
+    },
+    {
+      "feature": "num_lab_procedures",
+      "mean_abs_shap": 0.05477498844265938
+    },
+    {
+      "feature": "diag_1_group_Circulatory",
+      "mean_abs_shap": 0.050013843923807144
+    },
+    {
+      "feature": "time_in_hospital",
+      "mean_abs_shap": 0.04615388438105583
+    },
+    {
+      "feature": "service_utilization",
+      "mean_abs_shap": 0.03652079775929451
+    },
+    {
+      "feature": "diag_1_group_Respiratory",
+      "mean_abs_shap": 0.032048046588897705
+    },
+    {
+      "feature": "num_procedures",
+      "mean_abs_shap": 0.028979714959859848
+    },
+    {
+      "feature": "number_emergency",
+      "mean_abs_shap": 0.025388149544596672
+    },
+    {
+      "feature": "diag_2_group_Diabetes",
+      "mean_abs_shap": 0.022295186296105385
+    },
+    {
+      "feature": "diag_2_group_Respiratory",
+      "mean_abs_shap": 0.021235095337033272
+    },
+    {
+      "feature": "medical_specialty_group_Cardiology",
+      "mean_abs_shap": 0.02098657935857773
+    },
+    {
+      "feature": "insulin_Down",
+      "mean_abs_shap": 0.018784400075674057
+    }
+  ],
+  "runtime_seconds": 43.2
+}

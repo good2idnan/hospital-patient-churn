@@ -1,0 +1,262 @@
+{
+  "categorical": {
+    "race": [
+      "AfricanAmerican",
+      "Asian",
+      "Caucasian",
+      "Hispanic",
+      "Other",
+      "Unknown"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "admission_type": [
+      "Elective",
+      "Emergency",
+      "Newborn",
+      "Trauma",
+      "Unknown",
+      "Urgent"
+    ],
+    "discharge_group": [
+      "AgainstMedicalAdvice",
+      "Home",
+      "HomeHealth",
+      "Other",
+      "Transferred",
+      "Unknown"
+    ],
+    "admission_source": [
+      "EmergencyRoom",
+      "Other",
+      "Referral",
+      "Transfer",
+      "Unknown"
+    ],
+    "medical_specialty_group": [
+      "Cardiology",
+      "Emergency/Trauma",
+      "Family/GeneralPractice",
+      "Gastroenterology",
+      "InternalMedicine",
+      "Nephrology",
+      "ObstetricsandGynecology",
+      "Orthopedics",
+      "Orthopedics-Reconstructive",
+      "Other",
+      "Psychiatry",
+      "Pulmonology",
+      "Radiologist",
+      "Surgery-Cardiovascular/Thoracic",
+      "Surgery-General",
+      "Unknown",
+      "Urology"
+    ],
+    "payer_group": [
+      "BC",
+      "CH",
+      "CM",
+      "CP",
+      "DM",
+      "FR",
+      "HM",
+      "MC",
+      "MD",
+      "MP",
+      "OG",
+      "OT",
+      "PO",
+      "SI",
+      "SP",
+      "UN",
+      "Unknown",
+      "WC"
+    ],
+    "max_glu_serum": [
+      ">200",
+      ">300",
+      "None",
+      "Norm"
+    ],
+    "A1Cresult": [
+      ">7",
+      ">8",
+      "None",
+      "Norm"
+    ],
+    "change": [
+      "Ch",
+      "No"
+    ],
+    "diabetesMed": [
+      "No",
+      "Yes"
+    ],
+    "diag_1_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "diag_2_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "diag_3_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Missing",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "metformin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "repaglinide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glimepiride": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glipizide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glyburide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "pioglitazone": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "rosiglitazone": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "insulin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ]
+  },
+  "numeric": {
+    "age_ordinal": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 6.0,
+      "mean": 6.074
+    },
+    "n_med_changes": {
+      "min": 0.0,
+      "max": 4.0,
+      "median": 0.0,
+      "mean": 0.287
+    },
+    "n_meds_active": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0,
+      "mean": 1.187
+    },
+    "num_lab_procedures": {
+      "min": 1.0,
+      "max": 132.0,
+      "median": 44.0,
+      "mean": 42.907
+    },
+    "num_medications": {
+      "min": 1.0,
+      "max": 81.0,
+      "median": 15.0,
+      "mean": 15.979
+    },
+    "num_procedures": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0,
+      "mean": 1.334
+    },
+    "number_diagnoses": {
+      "min": 1.0,
+      "max": 16.0,
+      "median": 8.0,
+      "mean": 7.402
+    },
+    "number_emergency": {
+      "min": 0.0,
+      "max": 76.0,
+      "median": 0.0,
+      "mean": 0.198
+    },
+    "number_inpatient": {
+      "min": 0.0,
+      "max": 21.0,
+      "median": 0.0,
+      "mean": 0.631
+    },
+    "number_outpatient": {
+      "min": 0.0,
+      "max": 42.0,
+      "median": 0.0,
+      "mean": 0.369
+    },
+    "service_utilization": {
+      "min": 1.0,
+      "max": 82.0,
+      "median": 6.0,
+      "mean": 6.912
+    },
+    "time_in_hospital": {
+      "min": 1.0,
+      "max": 14.0,
+      "median": 4.0,
+      "mean": 4.379
+    },
+    "total_prior_visits": {
+      "min": 0.0,
+      "max": 80.0,
+      "median": 0.0,
+      "mean": 1.199
+    }
+  }
+}

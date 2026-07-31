@@ -1,0 +1,20 @@
+# Hospital Patient Churn Prediction — pinned to the versions this was built and
+# verified against (Python 3.13.12).
+
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.16.3
+scikit-learn==1.9.0
+xgboost==3.3.0
+lightgbm==4.7.0
+imbalanced-learn==0.14.2
+shap==0.52.0
+
+matplotlib==3.10.7
+seaborn==0.13.2
+plotly==6.9.0
+
+streamlit==1.60.0
+joblib==1.5.3
+
+pytest==8.4.2
